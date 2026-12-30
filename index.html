@@ -501,9 +501,12 @@ body[data-type="serif"] .card-title { font-family: var(--serif); font-style: ita
   margin: 0 0 28px;
 }
 .about-headline em { font-family: var(--serif); font-style: italic; }
-.about-text { font-size: clamp(20px, 2vw, 26px); line-height: 1.4; letter-spacing: -0.01em; }
-.about-text p { margin: 0 0 20px; }
-.about-text p.muted { color: var(--ink-soft); }
+.about-text { font-size: clamp(18px, 1.8vw, 23px); line-height: 1.5; letter-spacing: -0.01em; }
+.about-text p { margin: 0 0 22px; }
+.about-text p:last-child { margin-bottom: 0; }
+.about-text p.lead { font-size: clamp(23px, 2.5vw, 33px); line-height: 1.28; letter-spacing: -0.02em; margin-bottom: 26px; }
+.about-text p.muted { color: var(--ink-soft); font-size: clamp(15px, 1.4vw, 18px); line-height: 1.5; padding-top: 22px; border-top: 1px solid var(--rule); }
+.about-text em { font-family: var(--serif); font-style: italic; letter-spacing: 0; }
 
 /* Clients */
 .clients {
@@ -842,8 +845,9 @@ body[data-type="serif"] .card-title { font-family: var(--serif); font-style: ita
     <div class="about-body">
       <div class="about-eyebrow">— About</div>
       <div class="about-text">
-        <p>Elvir Ali is a creative producer based in Brooklyn, known for turning ideas into story-driven content that actually connects. Over seven years he's taken podcasts, trailers, documentary series, and branded work from concept to delivery across gaming, sports, and entertainment.</p>
-        <p>His credits span Call of Duty, Riot Games, Red Bull, Spotify, and Ubisoft. He created and produced CODPOD, the official Call of Duty podcast, and his C.O.D.E. campaign for the Call of Duty Endowment won a 2025 Gold Anthem Award. Whether it's a lean two-person shoot or a multi-camera production, he builds the room people want to be in and the content they remember.</p>
+        <p class="lead">Elvir Ali is a creative producer in Brooklyn. For seven years he's taken podcasts, trailers, documentary series, live events and branded campaigns from first idea to final delivery — across gaming, sports and music.</p>
+        <p>His clients include Call of Duty, Spotify, Red Bull, Ubisoft and Fanatics. He created and produced <em>CODPOD</em>, the official Call of Duty podcast. His campaign for the Call of Duty Endowment won a 2025 Gold Anthem Award.</p>
+        <p class="muted">These days he's also building AI into how productions run — from editing prep to versioning.</p>
       </div>
     </div>
   </div>
