@@ -8,7 +8,7 @@
 <link rel="icon" href="assets/favicon.ico" sizes="any" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
 <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
@@ -475,38 +475,35 @@ body[data-type="serif"] .card-title { font-family: var(--serif); font-style: ita
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 0.72fr 1fr;
-  gap: clamp(40px, 6vw, 88px);
+  grid-template-columns: 2fr 3fr;
+  gap: clamp(32px, 5vw, 72px);
   align-items: center;
 }
 .about-portrait {
   margin: 0;
-  align-self: stretch;
-  border: 1px solid var(--ink);
-  padding: 10px;
-  background: var(--bg);
 }
-.about-portrait img { width: 100%; height: 100%; min-height: 440px; object-fit: cover; object-position: center 20%; display: block; filter: grayscale(1) contrast(1.02); }
-.about-body { min-width: 0; padding-top: 0; }
+.about-portrait img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
+  filter: grayscale(1) contrast(1.02);
+}
+.about-body { min-width: 0; max-width: 560px; }
 .about-eyebrow {
   font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--ink-soft); margin-bottom: 16px;
+  text-transform: uppercase; color: var(--ink-soft); margin-bottom: 20px;
 }
-.about-headline {
-  font-family: var(--sans);
-  font-size: clamp(28px, 3.4vw, 44px);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  font-weight: 400;
-  margin: 0 0 28px;
+.about-text {
+  font-family: 'Inter Tight', var(--sans);
+  font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--ink);
 }
-.about-headline em { font-family: var(--serif); font-style: italic; }
-.about-text { font-size: clamp(18px, 1.8vw, 23px); line-height: 1.5; letter-spacing: -0.01em; }
-.about-text p { margin: 0 0 22px; }
+.about-text p { margin: 0 0 18px; }
 .about-text p:last-child { margin-bottom: 0; }
-.about-text p.lead { font-size: clamp(23px, 2.5vw, 33px); line-height: 1.28; letter-spacing: -0.02em; margin-bottom: 26px; }
-.about-text p.muted { color: var(--ink-soft); font-size: clamp(15px, 1.4vw, 18px); line-height: 1.5; padding-top: 22px; border-top: 1px solid var(--rule); }
-.about-text em { font-family: var(--serif); font-style: italic; letter-spacing: 0; }
 
 /* Clients */
 .clients {
@@ -633,10 +630,10 @@ body[data-type="serif"] .card-title { font-family: var(--serif); font-style: ita
      wordmarks (e.g. Activision) don't overflow and get clipped. */
   .card-client-logo img { transform: scale(min(var(--logo-scale, 1), 1.15)); }
   .card:hover .card-client-logo img { transform: scale(min(var(--logo-scale, 1), 1.15)); }
-  .about-inner { grid-template-columns: 1fr; gap: 32px; }
+  .about-inner { grid-template-columns: 1fr; gap: 28px; }
   .about-portrait { max-width: 340px; margin: 0 auto; }
-  .about-portrait img { min-height: 0; aspect-ratio: 4 / 5; }
-  .about-body { padding-top: 0; }
+  .about-portrait img { aspect-ratio: 4 / 5; }
+  .about-body { max-width: none; }
   .contact-inner { grid-template-columns: 1fr; gap: 36px; }
   .contact-portrait { max-width: 340px; margin: 0 auto; }
   .contact-portrait img { min-height: 0; aspect-ratio: 4 / 5; }
@@ -845,9 +842,9 @@ body[data-type="serif"] .card-title { font-family: var(--serif); font-style: ita
     <div class="about-body">
       <div class="about-eyebrow">— About</div>
       <div class="about-text">
-        <p class="lead">Elvir Ali is a creative producer in Brooklyn. For seven years he's taken podcasts, trailers, documentary series, live events and branded campaigns from first idea to final delivery — across gaming, sports and music.</p>
-        <p>His clients include Call of Duty, Spotify, Red Bull, Ubisoft and Fanatics. He created and produced <em>CODPOD</em>, the official Call of Duty podcast. His campaign for the Call of Duty Endowment won a 2025 Gold Anthem Award.</p>
-        <p class="muted">These days he's also building AI into how productions run — from editing prep to versioning.</p>
+        <p>Elvir Ali is a creative producer in Brooklyn. For seven years he's taken podcasts, trailers, documentary series, live events and branded campaigns from first idea to final delivery, across gaming, sports and music.</p>
+        <p>His clients include Call of Duty, Spotify, Red Bull, Ubisoft and Fanatics. He created and produced CODPOD, the official Call of Duty podcast. His campaign for the Call of Duty Endowment won a 2025 Gold Anthem Award.</p>
+        <p>These days he's also building AI into how productions run, from editing prep to versioning.</p>
       </div>
     </div>
   </div>
